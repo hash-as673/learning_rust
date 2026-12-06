@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "if_else"
+name = "getting_started"
 version = "0.1.0"

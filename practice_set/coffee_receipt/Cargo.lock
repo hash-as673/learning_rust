@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "for_loop"
+name = "coffee_receipt"
 version = "0.1.0"

@@ -1,5 +1,5 @@
 [package]
-name = "packet_header_unpacker"
+name = "coffee_receipt"
 version = "0.1.0"
 edition = "2024"
 
